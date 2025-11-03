@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+firebase-admin
+sqlalchemy
+alembic
+fpdf
+pydantic
+python-jose[cryptography]
+bcrypt
+json5
